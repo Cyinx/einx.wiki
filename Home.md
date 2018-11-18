@@ -116,7 +116,7 @@ func main() {
 	einx.Close()
 }
 ```
-5.register msg handlers or rpc.
+## register msg handlers or rpc.
 ```go
 import (
 	"msg_def"

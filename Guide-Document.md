@@ -1,6 +1,3 @@
-## Community
-   QQ Group:949907171
-
 ## Install
 ```
    go get github.com/go-sql-driver/mysql

@@ -1,10 +1,8 @@
-## Install
+### Install
 ```
-   go get github.com/go-sql-driver/mysql
-   go get github.com/yuin/gopher-lua
    go get github.com/Cyinx/einx
 ```
-## hello world
+### 使用einx创建一个简单的服务器
 
 ```go
 package main
@@ -21,7 +19,7 @@ func main() {
 	einx.Close()
 }
 ```
-## start a tcp server component.
+### 创建一个监听tcp端口的服务器
 
 ```go
 package clientmgr
@@ -95,7 +93,7 @@ func (this *ClientMgr) ServeRpc(agent Agent, id ProtoTypeID, b []byte) {
 
 ```
 
-## create a module and start a tcp server component.
+### 创建一个worker module用于处理逻辑
 ```go
 package main
 
@@ -113,7 +111,7 @@ func main() {
 	einx.Close()
 }
 ```
-## register msg handlers or rpc.
+### 注册Rpc或者消息handler到worker
 ```go
 import (
 	"msg_def"
@@ -134,7 +132,7 @@ func CheckVersion(ctx Context, args interface{}) {
 
 ```
 
-## register timer.
+### 注册定时器.
 ```go
 import (
 	"msg_def"

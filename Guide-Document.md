@@ -1,6 +1,18 @@
-### Install
+### 获取einx
 ```
    go get github.com/Cyinx/einx
+```
+```
+   在einx中使用mysql
+   go get github.com/go-sql-driver/mysql
+```
+```
+   在einx中使用gopher-lua
+   go get github.com/yuin/gopher-lua
+```
+### einx框架示例服务器地址
+```
+    https://github.com/Cyinx/game_server_einx
 ```
 ### 使用einx创建一个简单的服务器
 

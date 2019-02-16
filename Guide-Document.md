@@ -150,8 +150,11 @@ import (
 	"msg_def"
 )
 var logic = einx.GetModule("logic")
+var timerID uint64 = 0
 func InitDBHandler() {
-	logic.AddTimer(40 testTimer,1,"test")
+	timerID = logic.AddTimer(40,testTimer,1,"test")
+       //如果需要提前清除timer
+       logic.RemoveTimer(timerID)
 }
 
 func testTimer(ctx Context, args []interface{}) {
